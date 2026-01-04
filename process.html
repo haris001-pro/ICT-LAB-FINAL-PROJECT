@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Eterna Labs — Process</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    z-index: 1000;
+}
+
+.navbar {
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #5a4634;
+}
+
+.orbit {
+    width: 26px;
+    height: 26px;
+    border: 2px solid #5a4634;
+    border-radius: 50%;
+    border-right-color: transparent;
+    position: relative;
+    animation: rotateOrbit 6s linear infinite;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    background-color: #5a4634;
+    border-radius: 50%;
+    position: absolute;
+    top: -3px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@keyframes rotateOrbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.nav-links li a:hover {
+    color: #5a4634;
+}
+
+.process {
+    margin-top: 120px;
+    padding: 100px 60px;
+    background-color: #ffffff;
+}
+
+.process-title {
+    text-align: center;
+    color: #1f2933;
+    margin-bottom: 10px;
+}
+
+.process-title::before {
+    content: "●";
+    color: #5a4634;
+    margin-right: 8px;
+    font-size: 10px;
+}
+
+.process-subtitle {
+    text-align: center;
+    color: #8a7763;
+    font-size: 14px;
+    margin-bottom: 60px;
+}
+
+.slider-wrapper {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+.card {
+    width: 360px;
+    height: 360px;
+    flex-shrink: 0;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 40px;
+    margin-right: 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(90, 70, 52, 0.08);
+}
+
+.card:last-child {
+    margin-right: 0;
+}
+
+.step-label {
+    font-size: 13px;
+    color: #8a7763;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #1f2933;
+    margin-bottom: 14px;
+}
+
+.card p {
+    color: #4b5563;
+    font-size: 15px;
+}
+
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #5a4634;
+    border-radius: 50%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+.slider-arrow.right {
+    right: 10px;
+}
+
+.slider-arrow.left {
+    left: 10px;
+}
+
+.slider-arrow.right::before,
+.slider-arrow.left::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #5a4634;
+    border-bottom: 2px solid #5a4634;
+}
+
+.slider-arrow.right::before {
+    transform: rotate(-45deg);
+}
+
+.slider-arrow.left::before {
+    transform: rotate(135deg);
+}
+
+.footer {
+    background-color: #111827;
+    color: #9ca3af;
+    text-align: center;
+    padding: 50px 30px 30px;
+}
+
+.footer .logo {
+    justify-content: center;
+    color: #e5e7eb;
+}
+
+.footer .orbit {
+    border-color: #e5e7eb;
+    border-right-color: transparent;
+}
+
+.footer .dot {
+    background-color: #e5e7eb;
+}
+
+.footer-tagline {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-top: 10px;
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <div class="orbit"><span class="dot"></span></div>
+            <span>ETERNA LABS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="process">
+    <h2 class="process-title">How It Works</h2>
+    <p class="process-subtitle">
+        A structured automation workflow designed for continuous operation.
+    </p>
+
+    <div class="slider-wrapper">
+        <div class="slider-track" id="slider">
+
+            <div class="card">
+                <div class="step-label">Step 1</div>
+                <h3>Input</h3>
+                <p>
+                    System inputs such as data sources, triggers, and parameters
+                    are collected and standardized for accurate processing.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="step-label">Step 2</div>
+                <h3>Automation Setup</h3>
+                <p>
+                    Workflows and execution rules are configured to define
+                    predictable and scalable automation behavior.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="step-label">Step 3</div>
+                <h3>Execution</h3>
+                <p>
+                    Automated tasks are executed according to predefined logic,
+                    ensuring consistency and operational efficiency.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="step-label">Step 4</div>
+                <h3>Continuous Operation</h3>
+                <p>
+                    The system runs continuously, monitoring inputs and
+                    maintaining long-term performance.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="slider-arrow left" id="prev"></div>
+        <div class="slider-arrow right" id="next"></div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="logo">
+        <div class="orbit"><span class="dot"></span></div>
+        <span>ETERNA LABS</span>
+    </div>
+    <p class="footer-tagline">Where automation works around the clock</p>
+    <p class="footer-copy">© 2025 Eterna Labs. All rights reserved.</p>
+</footer>
+
+<script>
+let index = 0;
+const slider = document.getElementById('slider');
+const total = slider.children.length;
+const stepSize = 400;
+
+document.getElementById('next').onclick = () => {
+    if (index < total - 1) index++;
+    slider.style.transform = `translateX(-${index * stepSize}px)`;
+};
+
+document.getElementById('prev').onclick = () => {
+    if (index > 0) index--;
+    slider.style.transform = `translateX(-${index * stepSize}px)`;
+};
+</script>
+
+</body>
+</html>

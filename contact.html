@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Eterna Labs</title>
+<style>
+    /* =========================
+   BASE STYLES
+   ========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NAVBAR
+   ========================= */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    z-index: 1000;
+}
+
+.navbar {
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ===== LOGO ===== */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #5a4634;
+}
+
+.orbit {
+    width: 26px;
+    height: 26px;
+    border: 2px solid #5a4634;
+    border-radius: 50%;
+    border-right-color: transparent;
+    position: relative;
+    animation: rotateOrbit 6s linear infinite;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    background-color: #5a4634;
+    border-radius: 50%;
+    position: absolute;
+    top: -3px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.logo-text {
+    font-size: 15px;
+}
+
+@keyframes rotateOrbit {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* ===== NAV LINKS ===== */
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.nav-links li a:hover {
+    color: #5a4634;
+}
+
+
+/* =========================
+   HERO SECTION
+   ========================= */
+
+.hero {
+    margin-top: 100px;
+    padding: 120px 60px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h2 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    color: #1f2933;
+}
+
+.tagline {
+    font-size: 16px;
+    color: #8a7763;
+    margin-bottom: 25px;
+}
+
+.hero-desc {
+    color: #4b5563;
+    max-width: 480px;
+}
+
+
+/* =========================
+   HERO BUTTON
+   ========================= */
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 30px;
+    border: 1px solid #5a4634;
+    color: #5a4634;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #5a4634;
+    color: #ffffff;
+}
+
+
+/* =========================
+   HERO IMAGE
+   ========================= */
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    background-color: #f1ede9;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.hero-image img {
+    max-width: 520px;
+    box-shadow: 0 22px 42px rgba(90, 70, 52, 0.12);
+}
+
+
+/* =========================
+   SERVICES PREVIEW
+   ========================= */
+
+.services-preview {
+    padding: 110px 60px;
+    background-color: #f4f6f8;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1f2933;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #8a7763;
+    margin-bottom: 50px;
+    font-size: 14px;
+}
+
+.section-title::before {
+    content: "●";
+    color: #5a4634;
+    margin-right: 8px;
+    font-size: 10px;
+}
+
+.services-grid {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.service-card {
+    margin: 20px auto;
+    padding: 32px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+}
+
+.service-card h3 {
+    color: #1f2933;
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    color: #6b7280;
+}
+
+.service-icon {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #5a4634;
+    border-radius: 50%;
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.service-icon::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    background-color: #5a4634;
+    border-radius: 50%;
+    position: absolute;
+    top: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+/* =========================
+   WHY US
+   ========================= */
+
+.why-us {
+    padding: 110px 60px;
+    background-color: #ffffff;
+}
+
+.why-us h2 {
+    text-align: center;
+    color: #1f2933;
+}
+
+.why-us h2::before {
+    content: "●";
+    color: #5a4634;
+    margin-right: 8px;
+    font-size: 10px;
+}
+
+.why-us ul {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0;
+}
+
+.why-us ul li {
+    margin-bottom: 12px;
+    color: #4b5563;
+}
+
+
+/* =========================
+   CONTACT PAGE
+   ========================= */
+
+.contact-section {
+    margin-top: 100px;
+    padding: 120px 60px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #f4f6f8;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+}
+
+.contact-item {
+    margin-bottom: 15px;
+    color: #4b5563;
+    font-size: 15px;
+}
+
+.contact-item strong {
+    color: #5a4634;
+}
+
+.contact-brand {
+    margin-top: 50px;
+}
+
+.contact-brand h3 {
+    letter-spacing: 2px;
+    color: #5a4634;
+    margin-bottom: 8px;
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.footer {
+    background-color: #111827;
+    color: #9ca3af;
+    text-align: center;
+    padding: 50px 30px 30px;
+}
+
+.footer-brand {
+    margin-bottom: 18px;
+}
+
+.footer .logo {
+    justify-content: center;
+    color: #e5e7eb;
+}
+
+.footer .orbit {
+    border-color: #e5e7eb;
+    border-right-color: transparent;
+}
+
+.footer .dot {
+    background-color: #e5e7eb;
+}
+
+.footer-tagline {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-top: 10px;
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+</style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <div class="orbit">
+                    <span class="dot"></span>
+                </div>
+                <span class="logo-text">ETERNA LABS</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="process.html">Process</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <section class="contact-section">
+
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">
+            We’d love to hear from you. Reach out anytime.
+        </p>
+
+        <div class="contact-box">
+
+            <p class="contact-item">
+                <strong>Email:</strong>
+                contact@eternalabs.com
+            </p>
+
+            <p class="contact-item">
+                <strong>Phone:</strong>
+                +92 300 1234567
+            </p>
+
+        </div>
+
+        <div class="contact-brand">
+            <h3>Eterna Labs</h3>
+            <p class="tagline">Where automation works around the clock</p>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <div class="logo">
+                <div class="orbit">
+                    <span class="dot"></span>
+                </div>
+                <span class="logo-text">ETERNA LABS</span>
+            </div>
+
+            <p class="footer-tagline">
+                Where automation works around the clock
+            </p>
+        </div>
+
+        <p class="footer-copy">
+            © 2025 Eterna Labs. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

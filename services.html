@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Services | Eterna Labs</title>
+    <style>
+      /* =========================
+   BASE STYLES
+   ========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NAVBAR
+   ========================= */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    z-index: 1000;
+}
+
+.navbar {
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #5a4634;
+}
+
+.orbit {
+    width: 26px;
+    height: 26px;
+    border: 2px solid #5a4634;
+    border-radius: 50%;
+    border-right-color: transparent;
+    position: relative;
+    animation: rotateOrbit 6s linear infinite;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    background-color: #5a4634;
+    border-radius: 50%;
+    position: absolute;
+    top: -3px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@keyframes rotateOrbit {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* Nav links */
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.nav-links li a:hover {
+    color: #5a4634;
+}
+
+
+/* =========================
+   SERVICES SECTION
+   ========================= */
+
+.services-preview {
+    padding-top: 140px; /* offset for fixed navbar */
+    padding-bottom: 110px;
+    background-color: #f4f6f8;
+}
+
+/* Headings */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1f2933;
+}
+
+.section-title::before {
+    content: "●";
+    color: #5a4634;
+    margin-right: 8px;
+    font-size: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #8a7763;
+    margin-bottom: 50px;
+    font-size: 14px;
+}
+
+/* Grid */
+
+.services-grid {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Service cards */
+
+.service-card {
+    margin: 20px auto;
+    padding: 32px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(90, 70, 52, 0.12);
+}
+
+/* Expandable cards (details) */
+
+.service-card summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.service-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.service-card[open] {
+    box-shadow: 0 16px 36px rgba(90, 70, 52, 0.18);
+}
+
+/* Card text */
+
+.service-card h3 {
+    color: #1f2933;
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    color: #6b7280;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Icon */
+
+.service-icon {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #5a4634;
+    border-radius: 50%;
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.service-icon::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    background-color: #5a4634;
+    border-radius: 50%;
+    position: absolute;
+    top: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Buy button */
+
+.buy-btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 26px;
+    border: 1px solid #5a4634;
+    color: #5a4634;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.buy-btn:hover {
+    background-color: #5a4634;
+    color: #ffffff;
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.footer {
+    background-color: #111827;
+    color: #9ca3af;
+    text-align: center;
+    padding: 50px 30px 30px;
+}
+
+.footer-brand {
+    margin-bottom: 18px;
+}
+
+.footer .logo {
+    justify-content: center;
+    color: #e5e7eb;
+}
+
+.footer .orbit {
+    border-color: #e5e7eb;
+    border-right-color: transparent;
+}
+
+.footer .dot {
+    background-color: #e5e7eb;
+}
+
+.footer-tagline {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-top: 10px;
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: #6b7280;
+}
+  
+    </style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <div class="orbit"><span class="dot"></span></div>
+            <span class="logo-text">ETERNA LABS</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="services-preview">
+
+    <h2 class="section-title">Automation Systems</h2>
+    <p class="section-subtitle">
+        Ready-to-deploy systems designed to run around the clock.
+    </p>
+
+    <div class="services-grid">
+
+        <!-- 1 -->
+        <details class="service-card">
+            <summary>
+                <div class="service-icon"></div>
+                <h3>Lead Generation Automation</h3>
+            </summary>
+
+            <p>
+                Automatically identifies, filters, and organizes potential leads
+                based on predefined business criteria.
+            </p>
+
+            <p>
+                This system ensures a consistent flow of qualified prospects
+                without manual searching.
+            </p>
+
+            <a href="contact.html" class="buy-btn">Buy Now</a>
+        </details>
+
+        <!-- 2 -->
+        <details class="service-card">
+            <summary>
+                <div class="service-icon"></div>
+                <h3>AI Outreach & Messaging System</h3>
+            </summary>
+
+            <p>
+                Sends personalized emails or messages to leads automatically
+                using intelligent workflows.
+            </p>
+
+            <p>
+                It allows outreach to scale while maintaining consistency.
+            </p>
+
+            <a href="contact.html" class="buy-btn">Buy Now</a>
+        </details>
+
+        <!-- 3 -->
+        <details class="service-card">
+            <summary>
+                <div class="service-icon"></div>
+                <h3>Automated Follow-Up System</h3>
+            </summary>
+
+            <p>
+                Tracks responses and sends follow-ups automatically if no reply
+                is received within a set timeframe.
+            </p>
+
+            <p>
+                Ensures no opportunity is missed due to human delay.
+            </p>
+
+            <a href="contact.html" class="buy-btn">Buy Now</a>
+        </details>
+
+        <!-- 4 -->
+        <details class="service-card">
+            <summary>
+                <div class="service-icon"></div>
+                <h3>Workflow & Task Automation</h3>
+            </summary>
+
+            <p>
+                Automates repetitive internal tasks and triggers actions based
+                on predefined conditions.
+            </p>
+
+            <p>
+                Improves efficiency and reduces operational workload.
+            </p>
+
+            <a href="contact.html" class="buy-btn">Buy Now</a>
+        </details>
+
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="footer-brand">
+        <div class="logo">
+            <div class="orbit"><span class="dot"></span></div>
+            <span class="logo-text">ETERNA LABS</span>
+        </div>
+        <p class="footer-tagline">Where automation works around the clock</p>
+    </div>
+    <p class="footer-copy">© 2025 Eterna Labs. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
